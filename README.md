@@ -9,11 +9,7 @@ I am learning Cybersecurity, Web Security and Bug Bounty Hunting.
 ## Skills I Am Learning
 - Linux Fundamentals
 - Networking
-- Web Security
-- SQL Injection
-- Cross-Site Scripting (XSS)
 - Burp Suite
-- Git and GitHub
 
 ## Practice Platforms
 - TryHackMe
